@@ -3,7 +3,7 @@
 一个纯前端、单文件的浏览器录制工具，断网也能用。所有录制、裁剪、截图都在本地完成，数据不离开你的设备。
 A pure front-end, single-file browser recording toolkit. Works offline. All recording, trimming, and screenshots happen locally — no data leaves your device.
 
-🔗 **在线预览 / Live Demo**: https://hezhi9.github.io/hezhi/
+🔗 **在线预览 / Live Demo**: https://hezhi9.github.io/offline-recorder/
 
 ---
 
@@ -44,8 +44,8 @@ A pure front-end, single-file browser recording toolkit. Works offline. All reco
 3. 按页面上的操作说明使用。
    Follow the on-page instructions.
 
-也可以直接访问 GitHub Pages 在线预览：https://hezhi9.github.io/hezhi/
-Or try it online via GitHub Pages: https://hezhi9.github.io/hezhi/
+也可以直接访问 GitHub Pages 在线预览：https://hezhi9.github.io/offline-recorder/
+Or try it online via GitHub Pages: https://hezhi9.github.io/offline-recorder/
 
 ---
 
